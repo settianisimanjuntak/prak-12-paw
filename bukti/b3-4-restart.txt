@@ -1,0 +1,17 @@
+B3.4 — Tambah lewat /docs, matikan server, nyalakan lagi, buktikan data masih ada
+Tambah lewat POST /matkul (endpoint yang dipanggil /docs):
+  POST {"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"Mata kuliah RPL"}
+  -> 201 {"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"Mata kuliah RPL","id":7}
+  PUT /matkul/IF25-22040 -> 200, deskripsi menjadi "RPL - diperbarui"
+Server dimatikan (proses fastapi dihentikan; curl ke http://127.0.0.1:8000/ gagal),
+lalu dinyalakan lagi dengan fastapi dev app/main.py --port 8000.
+Sesudah restart:
+  GET /matkul/IF25-22040 -> 200
+  {"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"RPL - diperbarui","id":7}
+  GET /matkul -> jumlah matkul: 7
+  [IF25-21012, IF25-21020, IF25-21099, IF25-22014, IF25-22017, IF25-22030, IF25-22040]
+  psql SELECT ... WHERE kode='IF25-22040' -> 1 baris.
+Data tidak hilang karena tersimpan di PostgreSQL, bukan di list Python.
+Halaman Next.js P11 (web/) tetap berjalan tanpa diubah: npm run build
+Compiled successfully, dan http://localhost:3000 menampilkan "Mata kuliah"
+dan formulir "Tambah mata kuliah".
