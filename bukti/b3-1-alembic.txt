@@ -1,0 +1,17 @@
+B3.1 — Inisialisasi Alembic dan migrasi pertama untuk tabel matkul
+Perintah: alembic init alembic
+Lalu alembic/env.py diatur: target_metadata = Base.metadata (app.models),
+DATABASE_URL dibaca dari .env.
+Migrasi pertama dibuat dengan autogenerate terhadap basis data kosong
+(krs_kosong) supaya hasilnya bersih:
+  alembic revision --autogenerate -m "buat tabel matkul"
+  -> alembic/versions/f9971efca289_buat_tabel_matkul.py
+  upgrade(): op.create_table('matkul', id, kode VARCHAR(12) UNIQUE,
+    nama TEXT, sks INT, CHECK sks BETWEEN 1 AND 6, PRIMARY KEY id)
+Bukti upgrade di basis data kosong:
+  alembic upgrade head  ->  Running upgrade  -> f9971efca289, buat tabel matkul
+  \dt di krs_kosong: alembic_version, matkul
+  SELECT * FROM alembic_version;  ->  f9971efca289
+Di basis data utama krs_124140055 tabel matkul sudah ada dari schema.sql,
+jadi migrasi pertama ditandai sudah diterapkan tanpa menghapus data:
+  alembic stamp head  ->  f9971efca289 (head)
