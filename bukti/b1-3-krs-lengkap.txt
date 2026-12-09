@@ -1,0 +1,16 @@
+===== B1.3 KRS lengkap semester 3 =====
+      mahasiswa       |            matkul            | sks 
+----------------------+------------------------------+-----
+ Bima                 | Jaringan Komputer            |   3
+ Bima                 | Pengembangan Aplikasi Web    |   3
+ Rani                 | Basis Data                   |   3
+ Rani                 | Pengembangan Aplikasi Mobile |   2
+ Rani                 | Pengembangan Aplikasi Web    |   3
+ Sari                 | Basis Data                   |   3
+ Settiani Simanjuntak | Basis Data                   |   3
+ Settiani Simanjuntak | Jaringan Komputer            |   3
+ Settiani Simanjuntak | Kerja Praktik                |   2
+ Settiani Simanjuntak | Pengembangan Aplikasi Mobile |   2
+ Settiani Simanjuntak | Pengembangan Aplikasi Web    |   3
+(11 rows)
+
