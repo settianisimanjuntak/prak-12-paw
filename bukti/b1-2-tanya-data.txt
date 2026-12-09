@@ -1,0 +1,24 @@
+===== B1.2 sebelum UPDATE =====
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+ IF25-22014 | Pengembangan Aplikasi Web    |   3
+(4 rows)
+
+===== B1.2 UPDATE =====
+UPDATE 1
+===== B1.2 sesudah UPDATE =====
+    kode    |           nama            | sks 
+------------+---------------------------+-----
+ IF25-21012 | Basis Data                |   3
+ IF25-21020 | Jaringan Komputer         |   3
+ IF25-22014 | Pengembangan Aplikasi Web |   3
+(3 rows)
+
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-22017 | Pengembangan Aplikasi Mobile |   2
+(1 row)
+
