@@ -1,0 +1,9 @@
+===== B2.4 coba_tanpa_commit.py =====
+Ditambahkan ke session (tanpa commit): IF25-22031
+Setelah session ditutup, ditemukan di database: False
+===== cek psql =====
+    kode    |       nama        | sks 
+------------+-------------------+-----
+ IF25-22030 | Kecerdasan Buatan |   3
+(1 row)
+
