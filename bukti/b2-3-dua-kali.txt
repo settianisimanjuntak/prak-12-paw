@@ -1,0 +1,8 @@
+===== B2.3 coba.py jalankan 2 =====
+Sudah ada, tidak ditambah lagi: IF25-22030 Kecerdasan Buatan
+Mata kuliah ber-SKS 3 urut nama:
+- IF25-21012 Basis Data (3 SKS)
+- IF25-21020 Jaringan Komputer (3 SKS)
+- IF25-22030 Kecerdasan Buatan (3 SKS)
+- IF25-22014 Pengembangan Aplikasi Web (3 SKS)
+Jumlah: 4
