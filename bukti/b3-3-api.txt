@@ -1,0 +1,19 @@
+=== B3.3 POST /matkul 201 ===
+{"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"Mata kuliah RPL","id":7}
+HTTP 201
+=== POST duplikat 409 ===
+{"detail":"Kode mata kuliah sudah ada"}
+HTTP 409
+=== GET /matkul/IF25-22040 ===
+{"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"Mata kuliah RPL","id":7}
+HTTP 200
+=== GET /matkul/XXX 404 ===
+{"detail":"Mata kuliah tidak ditemukan"}
+HTTP 404
+=== PUT /matkul/IF25-22040 ===
+{"kode":"IF25-22040","nama":"Rekayasa Perangkat Lunak","sks":3,"deskripsi":"RPL - diperbarui","id":7}
+HTTP 200
+=== /docs dan /openapi.json ===
+docs HTTP 200
+API KRS dengan PostgreSQL
+['/', '/halo/{nama}', '/matkul', '/matkul/{kode}']
