@@ -1,0 +1,16 @@
+B4.2 — API item UTS: GET, POST, PUT, DELETE (SQLAlchemy + Alembic)
+Migrasi: alembic/versions/818677881e8f_tambah_tabel_kategori_dan_item_uts.py
+  Revises: f39946fc1a39
+  upgrade(): op.create_table('kategori', ...), op.create_table('item', ...)
+  alembic upgrade head -> 818677881e8f (head)
+Seed: uts/seed_uts.sql -> 8 kategori, 10 item.
+Uji API (server http://127.0.0.1:8000):
+  GET /items -> 10 item, pertama:
+    {"kategori_id":1,"judul":"Pantai Mutun","kabupaten":"Pesawaran","harga_tiket":25000,"jam_buka":"08.00-17.00","deskripsi":null,"id":1}
+  POST /items {"kategori_id":1,"judul":"Pantai Klara","kabupaten":"Pesawaran","harga_tiket":12000,"jam_buka":"08.00-17.00"}
+    -> 201, id 11
+  PUT /items/11 (harga_tiket 15000) -> 200
+  PUT /items/999 -> 404 {"detail": "Item tidak ditemukan"}
+  DELETE /items/11 -> 204
+  DELETE /items/11 lagi -> 404 {"detail": "Item tidak ditemukan"}
+  GET /items sesudahnya -> 10 item (kembali ke data seed).
