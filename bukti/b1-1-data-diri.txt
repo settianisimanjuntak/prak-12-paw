@@ -1,0 +1,67 @@
+===== B1.1 =====
+INSERT 0 1
+INSERT 0 5
+         nama         |    kode    |             nama             | sks 
+----------------------+------------+------------------------------+-----
+ Settiani Simanjuntak | IF25-21012 | Basis Data                   |   3
+ Settiani Simanjuntak | IF25-21020 | Jaringan Komputer            |   3
+ Settiani Simanjuntak | IF25-21099 | Kerja Praktik                |   2
+ Settiani Simanjuntak | IF25-22017 | Pengembangan Aplikasi Mobile |   3
+ Settiani Simanjuntak | IF25-22014 | Pengembangan Aplikasi Web    |   3
+(5 rows)
+
+===== B1.2 sebelum UPDATE =====
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+ IF25-22014 | Pengembangan Aplikasi Web    |   3
+(4 rows)
+
+===== B1.2 UPDATE =====
+UPDATE 1
+===== B1.2 sesudah UPDATE =====
+    kode    |           nama            | sks 
+------------+---------------------------+-----
+ IF25-21012 | Basis Data                |   3
+ IF25-21020 | Jaringan Komputer         |   3
+ IF25-22014 | Pengembangan Aplikasi Web |   3
+(3 rows)
+
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-22017 | Pengembangan Aplikasi Mobile |   2
+(1 row)
+
+===== B1.3 KRS lengkap semester 3 =====
+      mahasiswa       |            matkul            | sks 
+----------------------+------------------------------+-----
+ Bima                 | Jaringan Komputer            |   3
+ Bima                 | Pengembangan Aplikasi Web    |   3
+ Rani                 | Basis Data                   |   3
+ Rani                 | Pengembangan Aplikasi Mobile |   2
+ Rani                 | Pengembangan Aplikasi Web    |   3
+ Sari                 | Basis Data                   |   3
+ Settiani Simanjuntak | Basis Data                   |   3
+ Settiani Simanjuntak | Jaringan Komputer            |   3
+ Settiani Simanjuntak | Kerja Praktik                |   2
+ Settiani Simanjuntak | Pengembangan Aplikasi Mobile |   2
+ Settiani Simanjuntak | Pengembangan Aplikasi Web    |   3
+(11 rows)
+
+===== B1.4 Rekap > 11 =====
+      mahasiswa       | total_sks 
+----------------------+-----------
+ Settiani Simanjuntak |        13
+(1 row)
+
+===== Rekap semua (cek) =====
+      mahasiswa       | total_sks 
+----------------------+-----------
+ Settiani Simanjuntak |        13
+ Rani                 |         8
+ Bima                 |         6
+ Sari                 |         3
+(4 rows)
+
