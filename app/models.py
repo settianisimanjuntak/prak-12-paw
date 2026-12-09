@@ -21,3 +21,29 @@ class Matkul(Base):
     deskripsi: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     __table_args__ = (CheckConstraint("sks BETWEEN 1 AND 6", name="matkul_sks_check"),)
+
+
+class Kategori(Base):
+    __tablename__ = "kategori"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    nama: Mapped[str] = mapped_column(String(50), unique=True, nullable=False)
+    deskripsi: Mapped[str | None] = mapped_column(Text, nullable=True)
+
+
+class Item(Base):
+    __tablename__ = "item"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    kategori_id: Mapped[int] = mapped_column(
+        Integer, ForeignKey("kategori.id", ondelete="CASCADE"), nullable=False
+    )
+    judul: Mapped[str] = mapped_column(String(100), nullable=False)
+    kabupaten: Mapped[str] = mapped_column(String(50), nullable=False)
+    harga_tiket: Mapped[int] = mapped_column(Integer, nullable=False)
+    jam_buka: Mapped[str] = mapped_column(String(20), nullable=False)
+    deskripsi: Mapped[str | None] = mapped_column(Text, nullable=True)
+
+    __table_args__ = (
+        CheckConstraint("harga_tiket >= 0", name="item_harga_tiket_check"),
+    )
