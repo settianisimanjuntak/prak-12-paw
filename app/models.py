@@ -17,7 +17,7 @@ class Matkul(Base):
     kode: Mapped[str] = mapped_column(String(12), unique=True, nullable=False)
     nama: Mapped[str] = mapped_column(Text, nullable=False)
     sks: Mapped[int] = mapped_column(Integer, nullable=False)
-    # Kolom deskripsi ditambahkan di Bagian 3 Soal 2 (migrasi Alembic 0002);
-    # di Bagian 2 model ini masih tanpa deskripsi, sesuai tabel schema.sql.
+    # Ditambahkan di Bagian 3 Soal 2 (migrasi Alembic 0002).
+    deskripsi: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     __table_args__ = (CheckConstraint("sks BETWEEN 1 AND 6", name="matkul_sks_check"),)
