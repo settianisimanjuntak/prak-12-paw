@@ -1,0 +1,15 @@
+===== B1.4 Rekap > 11 =====
+      mahasiswa       | total_sks 
+----------------------+-----------
+ Settiani Simanjuntak |        13
+(1 row)
+
+===== Rekap semua (cek) =====
+      mahasiswa       | total_sks 
+----------------------+-----------
+ Settiani Simanjuntak |        13
+ Rani                 |         8
+ Bima                 |         6
+ Sari                 |         3
+(4 rows)
+
